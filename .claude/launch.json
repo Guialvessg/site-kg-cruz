@@ -6,6 +6,12 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["app.py"],
       "port": 5000
+    },
+    {
+      "name": "kg-cruz-react",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["react/node_modules/vite/bin/vite.js", "react", "--port", "5173", "--strictPort"],
+      "port": 5173
     }
   ]
 }

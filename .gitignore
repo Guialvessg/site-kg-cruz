@@ -5,3 +5,7 @@ venv/
 .env
 instance/
 .claude/tools/
+
+# Versão React: pacotes instalados (npm install recria) e site gerado (npm run build recria)
+react/node_modules/
+react/dist/
