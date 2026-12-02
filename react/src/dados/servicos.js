@@ -29,12 +29,12 @@ export const servicos = [
       'Alterações contratuais (endereço, sócios, atividade)',
       'Baixa de empresa',
     ],
-    foto: 'paris-torre-eiffel.jpg',
+    foto: 'abertura-empresa-aberta.jpg',
     cor: '#1a1a1a',
     textoBotao: 'Solicitar atendimento',
     mensagem:
       'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de atendimento para *abertura, alteração ou baixa de empresa*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• O que preciso (abrir, alterar ou dar baixa):\n• Atividade da empresa:\n• Cidade:\n\nAguardo o retorno. Obrigado(a)!',
-    cartao: { titulo: 'Abertura', subtitulo: 'alteração e baixa', foto: 'rio-cristo-redentor.jpg', cor: '#1a1a1a' },
+    cartao: { titulo: 'Abertura', subtitulo: 'alteração e baixa', foto: 'abertura-empresa-aberta.jpg', cor: '#1a1a1a' },
   },
   {
     id: 'contabilidade',
@@ -47,7 +47,7 @@ export const servicos = [
       'Folha de pagamento e obrigações trabalhistas',
       'Relatórios para acompanhar o negócio',
     ],
-    foto: 'singapura-marina-bay.jpg',
+    foto: 'contabilidade-relatorio-mensal.jpg',
     cor: '#6b5210',
     textoBotao: 'Falar com contador',
     mensagem:
@@ -55,7 +55,7 @@ export const servicos = [
     cartao: {
       titulo: 'Contabilidade',
       subtitulo: 'mensal',
-      foto: 'nova-york-estatua-liberdade.jpg',
+      foto: 'contabilidade-relatorio-mensal.jpg',
       cor: '#6b5210',
     },
   },
