@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom';
+import BarraDeCores from '../componentes/BarraDeCores.jsx';
+import CarrosselSegmentos from '../componentes/CarrosselSegmentos.jsx';
 import ChamadaContato from '../componentes/ChamadaContato.jsx';
 import MarcaDagua from '../componentes/MarcaDagua.jsx';
 import SecaoAnimada from '../componentes/SecaoAnimada.jsx';
 import VideoRotativo from '../componentes/VideoRotativo.jsx';
 import { empresa } from '../dados/empresa.js';
-import { destaques, motivos } from '../dados/listas.js';
+import { destaques, motivos, segmentos } from '../dados/listas.js';
 import { videosInicio } from '../dados/midias.js';
 import { servicos } from '../dados/servicos.js';
 import { useTituloDaPagina } from '../utilidades/useTituloDaPagina.js';
@@ -24,7 +26,10 @@ export default function Inicio() {
         <div className="hero-text">
           <span>Assessoria Contábil Estratégica</span>
 
-          <h2>Contabilidade inteligente para empresas que querem crescer com segurança.</h2>
+          <h2>
+            Contabilidade <strong>inteligente</strong> para empresas que querem crescer com{' '}
+            <strong>segurança.</strong>
+          </h2>
 
           <p>
             Soluções contábeis, fiscais e empresariais para manter sua empresa regular,
@@ -40,33 +45,81 @@ export default function Inicio() {
             </Link>
           </div>
         </div>
-
-        <div className="hero-card">
-          <h3>Atendimento consultivo</h3>
-          <p>Mais clareza, segurança e estratégia para a rotina da sua empresa.</p>
-        </div>
       </section>
 
-      <SecaoAnimada className="destaques">
-        {destaques.map((destaque) => (
-          <div key={destaque.titulo}>
-            <h3>{destaque.titulo}</h3>
-            <p>{destaque.texto}</p>
-          </div>
-        ))}
+      <SecaoAnimada className="faixa">
+        <div className="faixa-destaques">
+          {destaques.map((destaque) => (
+            <div key={destaque.titulo}>
+              <h3>{destaque.titulo}</h3>
+              <p>{destaque.texto}</p>
+            </div>
+          ))}
+        </div>
+
+        <Link className="faixa-chamada" to="/#segmentos">
+          Atendemos empresas de vários segmentos.
+          <br />
+          <strong>Veja se o seu está aqui</strong>
+        </Link>
       </SecaoAnimada>
 
-      <SecaoAnimada className="servicos" id="servicos">
-        <span className="subtitulo">O que fazemos</span>
-        <h2>Nossos serviços</h2>
+      <BarraDeCores />
 
-        <div className="cards">
+      <SecaoAnimada className="segmentos" id="segmentos">
+        <div className="secao-topo">
+          <h2>
+            <strong>Segmentos</strong>
+            <br />
+            de atuação
+          </h2>
+
+          <p>
+            <strong>Contabilidade com visão de negócio</strong> para empresas de diferentes
+            áreas, com atendimento próximo e linguagem clara.
+          </p>
+        </div>
+
+        <CarrosselSegmentos segmentos={segmentos} />
+      </SecaoAnimada>
+
+      <SecaoAnimada className="solucoes" id="solucoes">
+        <div className="solucoes-decoracao" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div className="secao-topo">
+          <h2>
+            Nossas
+            <br />
+            <strong>soluções</strong>
+          </h2>
+
+          <div className="solucoes-aviso">
+            <p>Não sabe exatamente o que precisa?</p>
+            <Link className="botao-servico" to="/contato">
+              Entre em contato
+            </Link>
+          </div>
+        </div>
+
+        <div className="solucoes-grid">
           {servicos.map((servico) => (
-            <div className="card" key={servico.titulo}>
-              <div className="card-icon">{servico.icone}</div>
-              <h3>{servico.titulo}</h3>
-              <p>{servico.resumo}</p>
-            </div>
+            <Link
+              className="solucao"
+              key={servico.id}
+              to={`/servicos#${servico.id}`}
+              style={{ '--cor': servico.cartao.cor }}
+            >
+              <span className="solucao-quadro"></span>
+              <h3>{servico.cartao.titulo}</h3>
+              <p>{servico.cartao.subtitulo}</p>
+              <img src={`/images/cartoes/${servico.cartao.foto}`} alt="" loading="lazy" />
+            </Link>
           ))}
         </div>
       </SecaoAnimada>

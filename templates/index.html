@@ -10,6 +10,28 @@
 
 <body>
 
+{# ------------------------------------------------------------------
+   LISTAS DE CONTEÚDO (edite aqui para trocar os cartões da página)
+   ATENÇÃO: os SEGMENTOS abaixo são um RASCUNHO, ainda não confirmado.
+   ------------------------------------------------------------------ #}
+{% set segmentos = [
+  {'nome': 'Comércio e varejo',     'foto': 'sao-paulo.jpg'},
+  {'nome': 'Serviços',              'foto': 'skyline-noite.jpg'},
+  {'nome': 'Tecnologia',            'foto': 'cidade-moderna-noturna.jpg'},
+  {'nome': 'Saúde e bem-estar',     'foto': 'por-do-sol-cidade.jpg'},
+  {'nome': 'Construção civil',      'foto': 'arranha-ceus-noturno.jpg'},
+  {'nome': 'Indústria',             'foto': 'janelas-iluminadas.jpg'},
+  {'nome': 'Alimentação',           'foto': 'londres-noturna.jpg'},
+  {'nome': 'Profissionais liberais','foto': 'dubai.jpg'},
+] %}
+
+{% set solucoes = [
+  {'id': 'abertura',      'titulo': 'Abertura',      'subtitulo': 'de empresa',  'foto': 'nova-york.jpg',     'cor': '#1a1a1a'},
+  {'id': 'contabilidade', 'titulo': 'Contabilidade', 'subtitulo': 'mensal',      'foto': 'skyline-noite.jpg', 'cor': '#6b5210'},
+  {'id': 'regularizacao', 'titulo': 'Regularização', 'subtitulo': 'empresarial', 'foto': 'dubai.jpg',         'cor': '#a07f19'},
+  {'id': 'consultoria',   'titulo': 'Consultoria',   'subtitulo': 'tributária',  'foto': 'sao-paulo.jpg',     'cor': '#d4af37'},
+] %}
+
 <header>
   <div class="logo-area">
     <img src="{{ url_for('static', filename='images/logo-kg-cruz.png') }}" alt="Logo KG Cruz">
@@ -18,9 +40,19 @@
 
   <nav>
     <a href="/">Início</a>
-    <a href="/servicos">Serviços</a>
+
+    <div class="nav-item">
+      <a href="/servicos">Serviços</a>
+      <div class="submenu">
+        <a href="/servicos#abertura">Abertura de Empresa</a>
+        <a href="/servicos#contabilidade">Contabilidade Mensal</a>
+        <a href="/servicos#regularizacao">Regularização Empresarial</a>
+        <a href="/servicos#consultoria">Consultoria Tributária</a>
+      </div>
+    </div>
+
     <a href="/sobre">Sobre</a>
-    <a href="/contato">Contato</a>
+    <a class="nav-botao" href="/contato">Contato</a>
   </nav>
 </header>
 
@@ -46,7 +78,7 @@
   <div class="hero-text">
     <span>Assessoria Contábil Estratégica</span>
 
-    <h2>Contabilidade inteligente para empresas que querem crescer com segurança.</h2>
+    <h2>Contabilidade <strong>inteligente</strong> para empresas que querem crescer com <strong>segurança.</strong></h2>
 
     <p>
       Soluções contábeis, fiscais e empresariais para manter sua empresa regular,
@@ -58,58 +90,87 @@
       <a class="botao-secundario" href="/servicos">Conhecer serviços</a>
     </div>
   </div>
+</section>
 
-  <div class="hero-card">
-    <h3>Atendimento consultivo</h3>
-    <p>Mais clareza, segurança e estratégia para a rotina da sua empresa.</p>
+<section class="faixa reveal">
+  <div class="faixa-destaques">
+    <div>
+      <h3>+ Segurança</h3>
+      <p>Regularidade fiscal e contábil.</p>
+    </div>
+
+    <div>
+      <h3>+ Organização</h3>
+      <p>Processos empresariais mais claros.</p>
+    </div>
+
+    <div>
+      <h3>+ Estratégia</h3>
+      <p>Decisões baseadas em dados.</p>
+    </div>
+  </div>
+
+  <a class="faixa-chamada" href="#segmentos">
+    Atendemos empresas de vários segmentos.<br>
+    <strong>Veja se o seu está aqui</strong>
+  </a>
+</section>
+
+<div class="barra-cores" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<section class="segmentos reveal" id="segmentos">
+  <div class="secao-topo">
+    <h2><strong>Segmentos</strong><br>de atuação</h2>
+
+    <p>
+      <strong>Contabilidade com visão de negócio</strong> para empresas de diferentes áreas,
+      com atendimento próximo e linguagem clara.
+    </p>
+  </div>
+
+  <div class="carrossel">
+    <div class="carrossel-trilho">
+      {# A lista é desenhada 2 vezes: a segunda cópia faz o loop parecer infinito. #}
+      {% for copia in range(2) %}
+        {% for segmento in segmentos %}
+      <a class="cartao-segmento"
+         href="https://wa.me/5511952958968?text={{ ('Olá, gostaria de falar sobre contabilidade para o segmento: ' ~ segmento.nome) | urlencode }}"
+         target="_blank"
+         {% if copia == 1 %}aria-hidden="true" tabindex="-1"{% endif %}>
+        <img src="{{ url_for('static', filename='images/cartoes/' ~ segmento.foto) }}" alt="" loading="lazy">
+        <span>{{ segmento.nome }}</span>
+      </a>
+        {% endfor %}
+      {% endfor %}
+    </div>
   </div>
 </section>
 
-<section class="destaques reveal">
-  <div>
-    <h3>+ Segurança</h3>
-    <p>Regularidade fiscal e contábil.</p>
+<section class="solucoes reveal" id="solucoes">
+  <div class="solucoes-decoracao" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
   </div>
 
-  <div>
-    <h3>+ Organização</h3>
-    <p>Processos empresariais mais claros.</p>
+  <div class="secao-topo">
+    <h2>Nossas<br><strong>soluções</strong></h2>
+
+    <div class="solucoes-aviso">
+      <p>Não sabe exatamente o que precisa?</p>
+      <a class="botao-servico" href="/contato">Entre em contato</a>
+    </div>
   </div>
 
-  <div>
-    <h3>+ Estratégia</h3>
-    <p>Decisões baseadas em dados.</p>
-  </div>
-</section>
-
-<section class="servicos reveal" id="servicos">
-  <span class="subtitulo">O que fazemos</span>
-  <h2>Nossos serviços</h2>
-
-  <div class="cards">
-    <div class="card">
-      <div class="card-icon">📄</div>
-      <h3>Abertura de Empresa</h3>
-      <p>Abertura de CNPJ com orientação completa, enquadramento adequado e menos burocracia.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">📊</div>
-      <h3>Contabilidade Mensal</h3>
-      <p>Rotina contábil, fiscal e trabalhista para manter sua empresa regular e organizada.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">⚖️</div>
-      <h3>Regularização Empresarial</h3>
-      <p>Alterações contratuais, licenças, alvarás e suporte em processos de legalização.</p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">💼</div>
-      <h3>Consultoria Tributária</h3>
-      <p>Análise para reduzir riscos, melhorar a gestão fiscal e escolher o melhor regime tributário.</p>
-    </div>
+  <div class="solucoes-grid">
+    {% for solucao in solucoes %}
+    <a class="solucao" href="/servicos#{{ solucao.id }}" style="--cor: {{ solucao.cor }}">
+      <span class="solucao-quadro"></span>
+      <h3>{{ solucao.titulo }}</h3>
+      <p>{{ solucao.subtitulo }}</p>
+      <img src="{{ url_for('static', filename='images/cartoes/' ~ solucao.foto) }}" alt="" loading="lazy">
+    </a>
+    {% endfor %}
   </div>
 </section>
 

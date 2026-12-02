@@ -9,6 +9,9 @@ export default function SecaoAnimada({ className, id, children }) {
 
   useEffect(() => {
     function mostrarAoRolar() {
+      // Ao trocar de página, a seção some um instante antes de o ouvinte ser desligado.
+      if (!secao.current) return;
+
       const posicao = secao.current.getBoundingClientRect().top;
 
       if (posicao < window.innerHeight - 100) {

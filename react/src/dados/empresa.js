@@ -14,9 +14,11 @@ export const empresa = {
 };
 
 // Links do menu (aparecem no cabeçalho e no rodapé).
+//   comSubmenu: true  -> no cabeçalho, abre o menu com a lista de serviços
+//   botao: true       -> no cabeçalho, aparece como botão dourado
 export const menu = [
   { texto: 'Início', caminho: '/' },
-  { texto: 'Serviços', caminho: '/servicos' },
+  { texto: 'Serviços', caminho: '/servicos', comSubmenu: true },
   { texto: 'Sobre', caminho: '/sobre' },
-  { texto: 'Contato', caminho: '/contato' },
+  { texto: 'Contato', caminho: '/contato', botao: true },
 ];

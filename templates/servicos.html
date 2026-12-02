@@ -18,9 +18,19 @@
 
   <nav>
     <a href="/">Início</a>
-    <a href="/servicos">Serviços</a>
+
+    <div class="nav-item">
+      <a href="/servicos">Serviços</a>
+      <div class="submenu">
+        <a href="/servicos#abertura">Abertura de Empresa</a>
+        <a href="/servicos#contabilidade">Contabilidade Mensal</a>
+        <a href="/servicos#regularizacao">Regularização Empresarial</a>
+        <a href="/servicos#consultoria">Consultoria Tributária</a>
+      </div>
+    </div>
+
     <a href="/sobre">Sobre</a>
-    <a href="/contato">Contato</a>
+    <a class="nav-botao" href="/contato">Contato</a>
   </nav>
 </header>
 
@@ -42,7 +52,7 @@
 
 <section class="servicos-detalhados">
 
-  <div class="servico-linha">
+  <div class="servico-linha" id="abertura">
     <div class="servico-texto">
       <h3>Abertura de Empresa</h3>
       <p>
@@ -56,7 +66,7 @@
     </a>
   </div>
 
-  <div class="servico-linha">
+  <div class="servico-linha" id="contabilidade">
     <div class="servico-texto">
       <h3>Contabilidade Mensal</h3>
       <p>
@@ -70,7 +80,7 @@
     </a>
   </div>
 
-  <div class="servico-linha">
+  <div class="servico-linha" id="regularizacao">
     <div class="servico-texto">
       <h3>Regularização Empresarial</h3>
       <p>
@@ -84,7 +94,7 @@
     </a>
   </div>
 
-  <div class="servico-linha">
+  <div class="servico-linha" id="consultoria">
     <div class="servico-texto">
       <h3>Consultoria Tributária</h3>
       <p>

@@ -1,45 +1,45 @@
-// Lista de serviços. Ela alimenta DUAS partes do site:
-//   - os cartões da página Início (usa: icone, titulo, resumo)
-//   - as linhas da página Serviços (usa: titulo, descricao, textoBotao)
+// Lista de serviços. Ela alimenta TRÊS partes do site:
+//   - o menu "Serviços" do cabeçalho (usa: id, titulo)
+//   - os cartões "Nossas soluções" da página Início (usa: id, cartao)
+//   - as linhas da página Serviços (usa: id, titulo, descricao, textoBotao)
 //
 // Para incluir um serviço novo, copie um bloco { ... }, cole no fim da lista
-// e troque os textos. Ele aparece nas duas páginas.
+// e troque os textos. Ele aparece nos três lugares.
+//   id    -> nome curto, sem espaços nem acentos (vira o link /servicos#id)
+//   cartao -> como ele aparece no cartão da página Início
+//             (foto: arquivo em static/images/cartoes/, cor: cor da borda)
 
 export const servicos = [
   {
-    icone: '📄',
+    id: 'abertura',
     titulo: 'Abertura de Empresa',
-    resumo:
-      'Abertura de CNPJ com orientação completa, enquadramento adequado e menos burocracia.',
     descricao:
       'Auxiliamos na abertura do CNPJ, escolha do melhor enquadramento, definição do regime tributário e organização inicial da empresa.',
     textoBotao: 'Solicitar abertura',
+    cartao: { titulo: 'Abertura', subtitulo: 'de empresa', foto: 'nova-york.jpg', cor: '#1a1a1a' },
   },
   {
-    icone: '📊',
+    id: 'contabilidade',
     titulo: 'Contabilidade Mensal',
-    resumo:
-      'Rotina contábil, fiscal e trabalhista para manter sua empresa regular e organizada.',
     descricao:
       'Cuidamos das obrigações contábeis, fiscais e trabalhistas para manter sua empresa regular, segura e organizada.',
     textoBotao: 'Falar com contador',
+    cartao: { titulo: 'Contabilidade', subtitulo: 'mensal', foto: 'skyline-noite.jpg', cor: '#6b5210' },
   },
   {
-    icone: '⚖️',
+    id: 'regularizacao',
     titulo: 'Regularização Empresarial',
-    resumo:
-      'Alterações contratuais, licenças, alvarás e suporte em processos de legalização.',
     descricao:
       'Atuamos com alterações contratuais, baixa de empresa, licenças, alvarás e regularização de pendências empresariais.',
     textoBotao: 'Regularizar empresa',
+    cartao: { titulo: 'Regularização', subtitulo: 'empresarial', foto: 'dubai.jpg', cor: '#a07f19' },
   },
   {
-    icone: '💼',
+    id: 'consultoria',
     titulo: 'Consultoria Tributária',
-    resumo:
-      'Análise para reduzir riscos, melhorar a gestão fiscal e escolher o melhor regime tributário.',
     descricao:
       'Analisamos a realidade da sua empresa para identificar oportunidades, reduzir riscos e melhorar a gestão tributária.',
     textoBotao: 'Solicitar consultoria',
+    cartao: { titulo: 'Consultoria', subtitulo: 'tributária', foto: 'sao-paulo.jpg', cor: '#d4af37' },
   },
 ];

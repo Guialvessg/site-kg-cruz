@@ -7,6 +7,20 @@ export const destaques = [
   { titulo: '+ Estratégia', texto: 'Decisões baseadas em dados.' },
 ];
 
+// Cartões "Segmentos de atuação" (página Início).
+// ATENÇÃO: esta lista é um RASCUNHO, ainda não confirmado.
+// foto: arquivo em static/images/cartoes/
+export const segmentos = [
+  { nome: 'Comércio e varejo', foto: 'sao-paulo.jpg' },
+  { nome: 'Serviços', foto: 'skyline-noite.jpg' },
+  { nome: 'Tecnologia', foto: 'cidade-moderna-noturna.jpg' },
+  { nome: 'Saúde e bem-estar', foto: 'por-do-sol-cidade.jpg' },
+  { nome: 'Construção civil', foto: 'arranha-ceus-noturno.jpg' },
+  { nome: 'Indústria', foto: 'janelas-iluminadas.jpg' },
+  { nome: 'Alimentação', foto: 'londres-noturna.jpg' },
+  { nome: 'Profissionais liberais', foto: 'dubai.jpg' },
+];
+
 // Caixa "Por que escolher a KG Cruz?" (página Início).
 export const motivos = [
   'Atendimento direto e consultivo',

@@ -36,7 +36,8 @@ npm.cmd run build
 |---|---|
 | Mudar telefone, e-mail ou menu | `src/dados/empresa.js` |
 | Incluir ou editar um serviço | `src/dados/servicos.js` |
-| Editar destaques, missão ou valores | `src/dados/listas.js` |
+| Editar segmentos de atuação (rascunho!), destaques, missão ou valores | `src/dados/listas.js` |
+| Trocar a foto de um cartão (Início) | arquivo em `../static/images/cartoes/` + o nome em `listas.js` ou `servicos.js` |
 | Trocar vídeos ou fotos | `src/dados/midias.js` |
 | Editar os demais textos de uma página | `src/paginas/` |
 | Mudar cores, fontes ou espaçamentos | `../static/css/style.css` |

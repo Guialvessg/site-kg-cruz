@@ -19,7 +19,7 @@ export default function Servicos() {
 
       <section className="servicos-detalhados">
         {servicos.map((servico) => (
-          <div className="servico-linha" key={servico.titulo}>
+          <div className="servico-linha" id={servico.id} key={servico.id}>
             <div className="servico-texto">
               <h3>{servico.titulo}</h3>
               <p>{servico.descricao}</p>
