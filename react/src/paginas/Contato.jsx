@@ -1,4 +1,5 @@
 import ChamadaContato from '../componentes/ChamadaContato.jsx';
+import FormularioProposta from '../componentes/FormularioProposta.jsx';
 import TopoPagina from '../componentes/TopoPagina.jsx';
 import VideoDeFundo from '../componentes/VideoDeFundo.jsx';
 import { empresa } from '../dados/empresa.js';
@@ -28,6 +29,8 @@ export default function Contato() {
         <br />
         {empresa.cidade}
       </ChamadaContato>
+
+      <FormularioProposta />
     </>
   );
 }

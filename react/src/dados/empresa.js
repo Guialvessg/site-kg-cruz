@@ -13,6 +13,16 @@ export const empresa = {
   anoDireitos: 2026,
 };
 
+// Mensagem que já vem escrita quando a pessoa clica em um botão do WhatsApp.
+export const mensagemPadrao =
+  'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de mais informações.';
+
+// Monta o link do WhatsApp com a mensagem já escrita na conversa.
+// encodeURIComponent transforma o texto em formato seguro para endereço de internet.
+export function linkWhatsapp(mensagem = mensagemPadrao) {
+  return `${empresa.whatsappLink}?text=${encodeURIComponent(mensagem)}`;
+}
+
 // Links do menu (aparecem no cabeçalho e no rodapé).
 //   comSubmenu: true  -> no cabeçalho, abre o menu com a lista de serviços
 //   botao: true       -> no cabeçalho, aparece como botão dourado

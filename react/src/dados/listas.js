@@ -75,35 +75,31 @@ export const marcos = [
 ];
 
 // "Os pilares da nossa cultura" (página Sobre).
-// a e b: a palavra dividida em duas linhas. fundo e texto: cores do cartão.
+// palavra: o nome em maiúsculas (uma linha só). fundo e texto: cores do cartão.
 export const pilares = [
   {
-    a: 'TRANS',
-    b: 'PARÊNCIA',
+    palavra: 'TRANSPARÊNCIA',
     titulo: 'Transparência',
     frase: 'Comunicação direta e sem jargões, para você entender cada decisão sobre a sua empresa.',
     fundo: '#050505',
     texto: '#ffffff',
   },
   {
-    a: 'COMPRO',
-    b: 'MISSO',
+    palavra: 'COMPROMISSO',
     titulo: 'Compromisso',
     frase: 'Prazos e obrigações cumpridos com atenção, evitando riscos e multas desnecessárias.',
     fundo: '#3a2f1a',
     texto: '#ffffff',
   },
   {
-    a: 'PROXI',
-    b: 'MIDADE',
+    palavra: 'PROXIMIDADE',
     titulo: 'Proximidade',
     frase: 'Atendimento consultivo, acompanhando de perto a realidade de cada cliente.',
     fundo: '#8a6d12',
     texto: '#ffffff',
   },
   {
-    a: 'ATUALI',
-    b: 'ZAÇÃO',
+    palavra: 'ATUALIZAÇÃO',
     titulo: 'Atualização constante',
     frase: 'Acompanhamos as mudanças na legislação para manter a sua empresa em conformidade.',
     fundo: '#d4af37',

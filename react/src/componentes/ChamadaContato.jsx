@@ -1,6 +1,6 @@
 // A faixa de contato com o botão verde do WhatsApp.
 // Usada nas páginas Início, Sobre e Contato, com textos diferentes.
-import { empresa } from '../dados/empresa.js';
+import { empresa, linkWhatsapp } from '../dados/empresa.js';
 import MarcaDagua from './MarcaDagua.jsx';
 import SecaoAnimada from './SecaoAnimada.jsx';
 
@@ -16,7 +16,7 @@ export default function ChamadaContato({ id, subtitulo, titulo, children }) {
 
         <p>{children}</p>
 
-        <a className="botao-whatsapp" href={empresa.whatsappLink} target="_blank">
+        <a className="botao-whatsapp" href={linkWhatsapp()} target="_blank">
           <img src="/images/whatsapp.png" alt="WhatsApp" />
           Chamar no WhatsApp
         </a>

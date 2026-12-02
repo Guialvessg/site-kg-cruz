@@ -22,8 +22,9 @@
     <div class="nav-item">
       <a href="/servicos">Serviços</a>
       <div class="submenu">
-        <a href="/servicos#abertura">Abertura de Empresa</a>
+        <a href="/servicos#abertura">Abertura, Alteração ou Baixa</a>
         <a href="/servicos#contabilidade">Contabilidade Mensal</a>
+        <a href="/servicos#imposto-renda">Imposto de Renda</a>
         <a href="/servicos#regularizacao">Regularização Empresarial</a>
         <a href="/servicos#consultoria">Consultoria Tributária</a>
       </div>
@@ -61,12 +62,14 @@
       São Paulo – SP
     </p>
 
-    <a class="botao-whatsapp" href="https://wa.me/5511952958968" target="_blank">
+    <a class="botao-whatsapp" href="{{ link_whatsapp() }}" target="_blank">
       <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
       Chamar no WhatsApp
     </a>
   </div>
 </section>
+
+{% include '_formulario.html' %}
 
 <footer class="footer">
   <img class="marca-dagua marca-dagua--rodape" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
@@ -94,7 +97,7 @@
       <p>WhatsApp: (11) 95295-8968</p>
       <p>kgcruzcontabilidade@gmail.com</p>
 
-      <a class="footer-whatsapp" href="https://wa.me/5511952958968" target="_blank">
+      <a class="footer-whatsapp" href="{{ link_whatsapp() }}" target="_blank">
         Falar no WhatsApp
       </a>
     </div>
@@ -105,7 +108,7 @@
   </div>
 </footer>
 
-<a href="https://wa.me/5511952958968" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+<a href="{{ link_whatsapp() }}" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
   <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
   <span>Fale conosco</span>
 </a>

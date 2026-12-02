@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom';
 import BarraDeCores from '../componentes/BarraDeCores.jsx';
-import ChamadaContato from '../componentes/ChamadaContato.jsx';
 import FaixaDestaques from '../componentes/FaixaDestaques.jsx';
+import FormularioProposta from '../componentes/FormularioProposta.jsx';
 import MarcaDagua from '../componentes/MarcaDagua.jsx';
 import SecaoAnimada from '../componentes/SecaoAnimada.jsx';
 import SecaoSegmentos from '../componentes/SecaoSegmentos.jsx';
 import SecaoSolucoes from '../componentes/SecaoSolucoes.jsx';
 import VideoRotativo from '../componentes/VideoRotativo.jsx';
-import { empresa } from '../dados/empresa.js';
+import { empresa, linkWhatsapp } from '../dados/empresa.js';
 import { destaques, motivos } from '../dados/listas.js';
 import { videosInicio } from '../dados/midias.js';
 import { useTituloDaPagina } from '../utilidades/useTituloDaPagina.js';
@@ -38,7 +38,7 @@ export default function Inicio() {
           </p>
 
           <div className="hero-buttons">
-            <a className="botao" href={empresa.whatsappLink} target="_blank">
+            <a className="botao" href={linkWhatsapp()} target="_blank">
               Falar com especialista
             </a>
             <Link className="botao-secundario" to="/servicos">
@@ -91,14 +91,7 @@ export default function Inicio() {
         </div>
       </SecaoAnimada>
 
-      <ChamadaContato
-        id="contato"
-        subtitulo="Fale conosco"
-        titulo="Pronto para organizar sua empresa?"
-      >
-        Fale com a KG Cruz Assessoria Contábil e receba uma orientação personalizada para o
-        seu negócio.
-      </ChamadaContato>
+      <FormularioProposta />
     </>
   );
 }

@@ -1,11 +1,11 @@
 import BarraDeCores from '../componentes/BarraDeCores.jsx';
-import ChamadaContato from '../componentes/ChamadaContato.jsx';
 import FaixaDestaques from '../componentes/FaixaDestaques.jsx';
+import FormularioProposta from '../componentes/FormularioProposta.jsx';
 import SecaoAnimada from '../componentes/SecaoAnimada.jsx';
 import SecaoSegmentos from '../componentes/SecaoSegmentos.jsx';
 import TopoPagina from '../componentes/TopoPagina.jsx';
 import VideoRotativo from '../componentes/VideoRotativo.jsx';
-import { empresa } from '../dados/empresa.js';
+import { empresa, linkWhatsapp } from '../dados/empresa.js';
 import { destaquesServicos, etapas } from '../dados/listas.js';
 import { videosServicos } from '../dados/midias.js';
 import { servicos } from '../dados/servicos.js';
@@ -71,7 +71,7 @@ export default function Servicos() {
                 ))}
               </ul>
 
-              <a className="botao-servico" href={empresa.whatsappLink} target="_blank">
+              <a className="botao-servico" href={linkWhatsapp(servico.mensagem)} target="_blank">
                 {servico.textoBotao}
               </a>
             </div>
@@ -110,10 +110,7 @@ export default function Servicos() {
 
       <SecaoSegmentos />
 
-      <ChamadaContato subtitulo="Fale conosco" titulo="Pronto para escolher o serviço certo?">
-        Conte para a KG Cruz Assessoria Contábil o momento da sua empresa e receba uma
-        orientação personalizada.
-      </ChamadaContato>
+      <FormularioProposta />
     </>
   );
 }

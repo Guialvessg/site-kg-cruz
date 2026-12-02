@@ -38,7 +38,7 @@ export default function Cabecalho() {
                 <div className="submenu">
                   {servicos.map((servico) => (
                     <Link key={servico.id} to={`/servicos#${servico.id}`}>
-                      {servico.titulo}
+                      {servico.tituloMenu ?? servico.titulo}
                     </Link>
                   ))}
                 </div>

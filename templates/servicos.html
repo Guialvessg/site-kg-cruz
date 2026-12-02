@@ -22,8 +22,9 @@
     <div class="nav-item">
       <a href="/servicos">Serviços</a>
       <div class="submenu">
-        <a href="/servicos#abertura">Abertura de Empresa</a>
+        <a href="/servicos#abertura">Abertura, Alteração ou Baixa</a>
         <a href="/servicos#contabilidade">Contabilidade Mensal</a>
+        <a href="/servicos#imposto-renda">Imposto de Renda</a>
         <a href="/servicos#regularizacao">Regularização Empresarial</a>
         <a href="/servicos#consultoria">Consultoria Tributária</a>
       </div>
@@ -39,18 +40,26 @@
    ATENÇÃO: os itens "inclui" e as ETAPAS são RASCUNHO, ainda não confirmados.
    ------------------------------------------------------------------ #}
 {% set servicos = [
-  {'id': 'abertura', 'titulo': 'Abertura de Empresa', 'cor': '#1a1a1a', 'foto': 'paris-torre-eiffel.jpg', 'botao': 'Solicitar abertura',
-   'descricao': 'Auxiliamos na abertura do CNPJ, escolha do melhor enquadramento, definição do regime tributário e organização inicial da empresa.',
-   'inclui': ['Escolha do enquadramento e do regime tributário', 'Abertura do CNPJ e registros necessários', 'Licenças e alvarás', 'Orientação para os primeiros passos']},
+  {'id': 'abertura', 'titulo': 'Abertura, Alteração ou Baixa de Empresa', 'cor': '#1a1a1a', 'foto': 'paris-torre-eiffel.jpg', 'botao': 'Solicitar atendimento',
+   'descricao': 'Auxiliamos em todo o ciclo da empresa: abertura do CNPJ, escolha do melhor enquadramento e regime tributário, alterações contratuais e baixa quando for preciso encerrar.',
+   'inclui': ['Abertura do CNPJ e registros necessários', 'Escolha do enquadramento e do regime tributário', 'Alterações contratuais (endereço, sócios, atividade)', 'Baixa de empresa'],
+   'mensagem': 'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de atendimento para *abertura, alteração ou baixa de empresa*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• O que preciso (abrir, alterar ou dar baixa):\n• Atividade da empresa:\n• Cidade:\n\nAguardo o retorno. Obrigado(a)!'},
   {'id': 'contabilidade', 'titulo': 'Contabilidade Mensal', 'cor': '#6b5210', 'foto': 'singapura-marina-bay.jpg', 'botao': 'Falar com contador',
    'descricao': 'Cuidamos das obrigações contábeis, fiscais e trabalhistas para manter sua empresa regular, segura e organizada.',
-   'inclui': ['Escrituração contábil e fiscal', 'Apuração de impostos', 'Folha de pagamento e obrigações trabalhistas', 'Relatórios para acompanhar o negócio']},
+   'inclui': ['Escrituração contábil e fiscal', 'Apuração de impostos', 'Folha de pagamento e obrigações trabalhistas', 'Relatórios para acompanhar o negócio'],
+   'mensagem': 'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de um orçamento de *contabilidade mensal*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Nome da empresa:\n• Regime tributário (se souber):\n• Quantidade de funcionários:\n• Faturamento mensal aproximado:\n\nAguardo o retorno. Obrigado(a)!'},
+  {'id': 'imposto-renda', 'titulo': 'Imposto de Renda', 'cor': '#8a6d12', 'foto': 'dubai-burj-khalifa.jpg', 'botao': 'Declarar meu Imposto de Renda',
+   'descricao': 'Cuidamos da sua declaração de Imposto de Renda com conferência dos documentos e orientação para você declarar com segurança.',
+   'inclui': ['Declaração de Imposto de Renda Pessoa Física', 'Conferência de documentos e informações', 'Orientação para evitar a malha fina', 'Retificação de declarações já enviadas'],
+   'mensagem': 'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de ajuda com o *Imposto de Renda*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Tipo de declaração (pessoa física ou empresa):\n• Ano que preciso declarar:\n• Já enviei declarações antes? (sim ou não):\n\nAguardo o retorno. Obrigado(a)!'},
   {'id': 'regularizacao', 'titulo': 'Regularização Empresarial', 'cor': '#a07f19', 'foto': 'londres-big-ben.jpg', 'botao': 'Regularizar empresa',
-   'descricao': 'Atuamos com alterações contratuais, baixa de empresa, licenças, alvarás e regularização de pendências empresariais.',
-   'inclui': ['Alterações contratuais', 'Baixa de empresa', 'Licenças e alvarás', 'Regularização de pendências']},
+   'descricao': 'Atuamos para colocar a empresa em dia: licenças, alvarás, certidões e regularização de pendências empresariais.',
+   'inclui': ['Licenças e alvarás', 'Certidões e documentos da empresa', 'Regularização de pendências', 'Orientação para manter tudo em dia'],
+   'mensagem': 'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de atendimento para *regularização empresarial*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Nome da empresa ou CNPJ:\n• Situação (pendências, alvarás, licenças etc.):\n• Cidade:\n\nAguardo o retorno. Obrigado(a)!'},
   {'id': 'consultoria', 'titulo': 'Consultoria Tributária', 'cor': '#d4af37', 'foto': 'sydney-ponte.jpg', 'botao': 'Solicitar consultoria',
    'descricao': 'Analisamos a realidade da sua empresa para identificar oportunidades, reduzir riscos e melhorar a gestão tributária.',
-   'inclui': ['Análise do regime tributário', 'Planejamento tributário', 'Identificação de riscos e oportunidades', 'Orientação para decisões do negócio']},
+   'inclui': ['Análise do regime tributário', 'Planejamento tributário', 'Identificação de riscos e oportunidades', 'Orientação para decisões do negócio'],
+   'mensagem': 'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de uma *consultoria tributária*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Empresa e atividade:\n• Regime tributário atual:\n• O que gostaria de melhorar (pagar menos imposto, organizar a empresa etc.):\n\nAguardo o retorno. Obrigado(a)!'},
 ] %}
 
 {% set etapas = [
@@ -134,7 +143,7 @@
         {% endfor %}
       </ul>
 
-      <a class="botao-servico" href="https://wa.me/5511952958968" target="_blank">{{ servico.botao }}</a>
+      <a class="botao-servico" href="{{ link_whatsapp(servico.mensagem) }}" target="_blank">{{ servico.botao }}</a>
     </div>
 
     <div class="servico-destaque-foto">
@@ -166,24 +175,7 @@
 
 {% include '_segmentos.html' %}
 
-<section class="contato reveal">
-  <img class="marca-dagua marca-dagua--topo-esquerda" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
-
-  <div class="contato-box">
-    <span class="subtitulo">Fale conosco</span>
-
-    <h2>Pronto para escolher o serviço certo?</h2>
-
-    <p>
-      Conte para a KG Cruz Assessoria Contábil o momento da sua empresa e receba uma orientação personalizada.
-    </p>
-
-    <a class="botao-whatsapp" href="https://wa.me/5511952958968" target="_blank">
-      <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
-      Chamar no WhatsApp
-    </a>
-  </div>
-</section>
+{% include '_formulario.html' %}
 
 <footer class="footer">
   <img class="marca-dagua marca-dagua--rodape" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
@@ -210,7 +202,7 @@
       <p>São Paulo – SP</p>
       <p>WhatsApp: (11) 95295-8968</p>
 
-      <a class="footer-whatsapp" href="https://wa.me/5511952958968" target="_blank">
+      <a class="footer-whatsapp" href="{{ link_whatsapp() }}" target="_blank">
         Falar no WhatsApp
       </a>
     </div>
@@ -221,7 +213,7 @@
   </div>
 </footer>
 
-<a href="https://wa.me/5511952958968" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+<a href="{{ link_whatsapp() }}" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
   <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
   <span>Fale conosco</span>
 </a>

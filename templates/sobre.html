@@ -22,8 +22,9 @@
     <div class="nav-item">
       <a href="/servicos">Serviços</a>
       <div class="submenu">
-        <a href="/servicos#abertura">Abertura de Empresa</a>
+        <a href="/servicos#abertura">Abertura, Alteração ou Baixa</a>
         <a href="/servicos#contabilidade">Contabilidade Mensal</a>
+        <a href="/servicos#imposto-renda">Imposto de Renda</a>
         <a href="/servicos#regularizacao">Regularização Empresarial</a>
         <a href="/servicos#consultoria">Consultoria Tributária</a>
       </div>
@@ -51,10 +52,10 @@
 ] %}
 
 {% set pilares = [
-  {'a': 'TRANS', 'b': 'PARÊNCIA', 'titulo': 'Transparência', 'frase': 'Comunicação direta e sem jargões, para você entender cada decisão sobre a sua empresa.', 'fundo': '#050505', 'texto': '#ffffff'},
-  {'a': 'COMPRO', 'b': 'MISSO', 'titulo': 'Compromisso', 'frase': 'Prazos e obrigações cumpridos com atenção, evitando riscos e multas desnecessárias.', 'fundo': '#3a2f1a', 'texto': '#ffffff'},
-  {'a': 'PROXI', 'b': 'MIDADE', 'titulo': 'Proximidade', 'frase': 'Atendimento consultivo, acompanhando de perto a realidade de cada cliente.', 'fundo': '#8a6d12', 'texto': '#ffffff'},
-  {'a': 'ATUALI', 'b': 'ZAÇÃO', 'titulo': 'Atualização constante', 'frase': 'Acompanhamos as mudanças na legislação para manter a sua empresa em conformidade.', 'fundo': '#d4af37', 'texto': '#050505'},
+  {'palavra': 'TRANSPARÊNCIA', 'titulo': 'Transparência', 'frase': 'Comunicação direta e sem jargões, para você entender cada decisão sobre a sua empresa.', 'fundo': '#050505', 'texto': '#ffffff'},
+  {'palavra': 'COMPROMISSO', 'titulo': 'Compromisso', 'frase': 'Prazos e obrigações cumpridos com atenção, evitando riscos e multas desnecessárias.', 'fundo': '#3a2f1a', 'texto': '#ffffff'},
+  {'palavra': 'PROXIMIDADE', 'titulo': 'Proximidade', 'frase': 'Atendimento consultivo, acompanhando de perto a realidade de cada cliente.', 'fundo': '#8a6d12', 'texto': '#ffffff'},
+  {'palavra': 'ATUALIZAÇÃO', 'titulo': 'Atualização constante', 'frase': 'Acompanhamos as mudanças na legislação para manter a sua empresa em conformidade.', 'fundo': '#d4af37', 'texto': '#050505'},
 ] %}
 
 {% set equipe = [
@@ -196,7 +197,7 @@
   <div class="pilares-grid">
     {% for pilar in pilares %}
     <div class="pilar" style="--fundo: {{ pilar.fundo }}; --texto: {{ pilar.texto }}">
-      <span class="pilar-palavra">{{ pilar.a }}<br>{{ pilar.b }}</span>
+      <span class="pilar-palavra">{{ pilar.palavra }}</span>
       <p>{{ pilar.frase }}</p>
       <h3>{{ pilar.titulo }}</h3>
       <span class="pilar-seta">→</span>
@@ -247,7 +248,7 @@
       no seu negócio.
     </p>
 
-    <a class="botao-whatsapp" href="https://wa.me/5511952958968" target="_blank">
+    <a class="botao-whatsapp" href="{{ link_whatsapp() }}" target="_blank">
       <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
       Chamar no WhatsApp
     </a>
@@ -279,7 +280,7 @@
       <p>São Paulo – SP</p>
       <p>WhatsApp: (11) 95295-8968</p>
 
-      <a class="footer-whatsapp" href="https://wa.me/5511952958968" target="_blank">
+      <a class="footer-whatsapp" href="{{ link_whatsapp() }}" target="_blank">
         Falar no WhatsApp
       </a>
     </div>
@@ -290,7 +291,7 @@
   </div>
 </footer>
 
-<a href="https://wa.me/5511952958968" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+<a href="{{ link_whatsapp() }}" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
   <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
   <span>Fale conosco</span>
 </a>

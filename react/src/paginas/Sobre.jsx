@@ -141,11 +141,7 @@ export default function Sobre() {
               key={pilar.titulo}
               style={{ '--fundo': pilar.fundo, '--texto': pilar.texto }}
             >
-              <span className="pilar-palavra">
-                {pilar.a}
-                <br />
-                {pilar.b}
-              </span>
+              <span className="pilar-palavra">{pilar.palavra}</span>
               <p>{pilar.frase}</p>
               <h3>{pilar.titulo}</h3>
               <span className="pilar-seta">→</span>

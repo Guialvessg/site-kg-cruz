@@ -1,6 +1,6 @@
 // Cartões com foto. No computador passam sozinhos em loop (animação do CSS).
 // No celular (tela de toque) viram uma faixa que se arrasta com o dedo.
-import { empresa } from '../dados/empresa.js';
+import { linkWhatsapp } from '../dados/empresa.js';
 
 export default function CarrosselSegmentos({ segmentos }) {
   return (
@@ -16,7 +16,7 @@ export default function CarrosselSegmentos({ segmentos }) {
                 <a
                   key={`${copia}-${segmento.nome}`}
                   className="cartao-segmento"
-                  href={`${empresa.whatsappLink}?text=${encodeURIComponent(mensagem)}`}
+                  href={linkWhatsapp(mensagem)}
                   target="_blank"
                   // A cópia não deve ser lida por leitores de tela nem receber foco do teclado.
                   aria-hidden={copia === 1 ? 'true' : undefined}

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { empresa, menu } from '../dados/empresa.js';
+import { empresa, linkWhatsapp, menu } from '../dados/empresa.js';
 import MarcaDagua from './MarcaDagua.jsx';
 
 // "mostrarEmail" é uma "prop": uma informação que quem usa o componente entrega
@@ -30,7 +30,7 @@ export default function Rodape({ mostrarEmail }) {
           <p>WhatsApp: {empresa.whatsappTexto}</p>
           {mostrarEmail && <p>{empresa.email}</p>}
 
-          <a className="footer-whatsapp" href={empresa.whatsappLink} target="_blank">
+          <a className="footer-whatsapp" href={linkWhatsapp()} target="_blank">
             Falar no WhatsApp
           </a>
         </div>
