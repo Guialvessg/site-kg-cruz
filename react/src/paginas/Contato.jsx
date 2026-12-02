@@ -13,7 +13,11 @@ export default function Contato() {
       <TopoPagina
         fundo={<VideoDeFundo video={videoContato.video} capa={videoContato.capa} />}
         subtitulo="Fale conosco"
-        titulo="Vamos cuidar da contabilidade da sua empresa"
+        titulo={
+          <>
+            Vamos cuidar da <strong>contabilidade</strong> da sua empresa
+          </>
+        }
         texto="Fale direto com a KG Cruz Assessoria Contábil pelo WhatsApp, telefone ou e-mail."
       />
 

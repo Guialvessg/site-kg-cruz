@@ -62,11 +62,16 @@
 
 
 <section class="pagina-hero">
-  <div class="pagina-hero-slideshow">
-    <img src="{{ url_for('static', filename='images/cidades/paris-torre-eiffel.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/singapura-marina-bay.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/londres-big-ben.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/sydney-ponte.jpg') }}" alt="">
+  <div class="hero-video-rotator">
+    <video class="hero-video is-active" autoplay muted loop playsinline poster="{{ url_for('static', filename='images/cidades/londres-tower-bridge.jpg') }}">
+      <source src="{{ url_for('static', filename='videos/londres-tower-bridge.mp4') }}" type="video/mp4">
+    </video>
+    <video class="hero-video" autoplay muted loop playsinline poster="{{ url_for('static', filename='images/cidades/xangai-arranha-ceus.jpg') }}">
+      <source src="{{ url_for('static', filename='videos/xangai-arranha-ceus.mp4') }}" type="video/mp4">
+    </video>
+    <video class="hero-video" autoplay muted loop playsinline poster="{{ url_for('static', filename='images/cidades/nova-york-anoitecer.jpg') }}">
+      <source src="{{ url_for('static', filename='videos/nova-york-anoitecer.mp4') }}" type="video/mp4">
+    </video>
   </div>
   <div class="pagina-hero-overlay"></div>
 
@@ -248,6 +253,8 @@
     }
   });
 </script>
+
+<script src="{{ url_for('static', filename='js/rotador.js') }}"></script>
 
 </body>
 </html>

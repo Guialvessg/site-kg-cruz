@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Public Sans', Arial, sans-serif;
+  font-family: 'Inter', Arial, sans-serif;
 }
 
 :root {
@@ -23,9 +23,9 @@ body {
 h1,
 h2,
 h3 {
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: 'Inter', Arial, sans-serif;
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
@@ -79,8 +79,8 @@ header.scrolled::before {
 }
 
 .logo-area h1 {
-  font-size: 24px;
-  letter-spacing: 2px;
+  font-size: 20px;
+  letter-spacing: 1.5px;
   color: #d4af37;
 }
 
@@ -104,16 +104,14 @@ nav a:hover {
 nav a.nav-botao {
   background: #d4af37;
   color: #050505;
-  padding: 11px 24px;
-  border-radius: 10px;
+  padding: 10px 22px;
+  border-radius: 6px;
   font-weight: 600;
-  box-shadow: 0 8px 20px rgba(212,175,55,0.25);
 }
 
 nav a.nav-botao:hover {
   background: white;
   color: #050505;
-  transform: translateY(-2px);
 }
 
 /* Dropdown: menu que se abre ao passar o mouse (ou ao navegar com o teclado). */
@@ -146,11 +144,11 @@ nav a.nav-botao:hover {
   padding: 10px;
   background: #0b0b0b;
   border: 1px solid rgba(212,175,55,0.3);
-  border-radius: 12px;
-  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
   opacity: 0;
   visibility: hidden;
-  transform: translateY(8px);
+  transform: translateY(4px);
   transition: 0.3s;
 }
 
@@ -164,7 +162,7 @@ nav a.nav-botao:hover {
 .submenu a {
   display: block;
   padding: 10px 14px;
-  border-radius: 8px;
+  border-radius: 4px;
 }
 
 .submenu a:hover {
@@ -239,7 +237,7 @@ nav a.nav-botao:hover {
 
 .hero-text h2 {
   font-size: 56px;
-  font-weight: 400;
+  font-weight: 300;
   line-height: 1.08;
   margin: 22px 0;
   max-width: 880px;
@@ -269,7 +267,7 @@ nav a.nav-botao:hover {
 .botao-secundario {
   display: inline-block;
   padding: 14px 28px;
-  border-radius: 8px;
+  border-radius: 6px;
   text-decoration: none;
   font-weight: 600;
   transition: 0.3s;
@@ -282,8 +280,7 @@ nav a.nav-botao:hover {
 }
 
 .botao:hover {
-  background: white;
-  transform: translateY(-3px);
+  background: #e6c35a;
 }
 
 .botao-secundario {
@@ -292,9 +289,8 @@ nav a.nav-botao:hover {
 }
 
 .botao-secundario:hover {
-  background: #d4af37;
-  color: black;
-  transform: translateY(-3px);
+  background: rgba(255,255,255,0.12);
+  color: white;
 }
 
 /* FAIXA DE DESTAQUES + BARRA DE CORES (logo abaixo do vídeo) */
@@ -428,7 +424,7 @@ nav a.nav-botao:hover {
   flex: 0 0 240px;
   height: 400px;
   margin-right: 26px;
-  border-radius: 16px;
+  border-radius: 10px;
   overflow: hidden;
   display: block;
   color: white;
@@ -478,11 +474,11 @@ nav a.nav-botao:hover {
 }
 
 .cartao-segmento:hover img {
-  transform: scale(1.07);
+  transform: scale(1.04);
 }
 
 .cartao-segmento:hover::before {
-  transform: translateX(6px);
+  transform: translateX(4px);
 }
 
 @keyframes rolarSegmentos {
@@ -559,9 +555,8 @@ nav a.nav-botao:hover {
   text-align: center;
   background: white;
   border: 1px solid rgba(212,175,55,0.4);
-  border-radius: 16px;
+  border-radius: 10px;
   padding: 26px 34px;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
 }
 
 .solucoes-aviso p {
@@ -583,18 +578,16 @@ nav a.nav-botao:hover {
   height: 440px;
   padding: 26px 24px 0;
   background: white;
-  border: 2px solid var(--cor);
-  border-radius: 18px;
+  border: 1.5px solid var(--cor);
+  border-radius: 10px;
   overflow: hidden;
   color: #111;
   text-decoration: none;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
   transition: 0.35s;
 }
 
 .solucao:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 18px 40px rgba(0,0,0,0.16);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
 }
 
 .solucao-quadro {
@@ -630,54 +623,10 @@ nav a.nav-botao:hover {
 }
 
 .solucao:hover img {
-  transform: scale(1.06);
+  transform: scale(1.04);
 }
 
 /* PÚBLICO */
-
-.publico {
-  padding: 90px 8%;
-  background: #f4f4f4;
-  text-align: center;
-}
-
-.publico h2 {
-  font-size: 42px;
-  max-width: 850px;
-  margin: 12px auto 42px;
-}
-
-.publico-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-  max-width: 1100px;
-  margin: auto;
-}
-
-.publico-card {
-  background: #fff;
-  padding: 28px;
-  border-radius: 18px;
-  border: 1px solid rgba(212,175,55,0.25);
-  box-shadow: 0 10px 28px rgba(0,0,0,0.07);
-  transition: 0.35s;
-}
-
-.publico-card:hover {
-  transform: translateY(-10px);
-  border-color: #d4af37;
-}
-
-.publico-card h3 {
-  margin-bottom: 14px;
-  color: #111;
-}
-
-.publico-card p {
-  color: #555;
-  line-height: 1.6;
-}
 
 /* SOBRE */
 
@@ -706,9 +655,9 @@ nav a.nav-botao:hover {
 }
 
 .sobre-box {
-  background: linear-gradient(145deg, #21170f, #050505);
+  background: #1b1b1b;
   padding: 40px;
-  border-radius: 18px;
+  border-radius: 10px;
   border: 1px solid rgba(212,175,55,0.35);
 }
 
@@ -727,9 +676,7 @@ nav a.nav-botao:hover {
 
 .contato {
   padding: 110px 8%;
-  background:
-    radial-gradient(circle at top right, rgba(212,175,55,0.18), transparent 35%),
-    linear-gradient(135deg, #050505, #1b130d 60%, #332313);
+  background: #111111;
   color: white;
   text-align: center;
   position: relative;
@@ -741,10 +688,8 @@ nav a.nav-botao:hover {
   margin: auto;
   padding: 55px 35px;
   border: 1px solid rgba(212,175,55,0.28);
-  border-radius: 24px;
-  background: rgba(255,255,255,0.04);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 18px 45px rgba(0,0,0,0.25);
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
 }
 
 .contato h2 {
@@ -766,11 +711,10 @@ nav a.nav-botao:hover {
   background: #25D366;
   color: white;
   padding: 15px 30px;
-  border-radius: 999px;
+  border-radius: 6px;
   text-decoration: none;
   font-weight: 700;
   font-size: 16px;
-  box-shadow: 0 12px 28px rgba(37,211,102,0.28);
   transition: 0.3s;
 }
 
@@ -781,8 +725,7 @@ nav a.nav-botao:hover {
 }
 
 .botao-whatsapp:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 18px 38px rgba(37,211,102,0.38);
+  background: #1fb857;
 }
 
 /* MARCA D'ÁGUA */
@@ -836,57 +779,17 @@ nav a.nav-botao:hover {
   overflow: hidden;
 }
 
-.pagina-hero-slideshow {
-  position: absolute;
-  inset: 0;
-  z-index: -3;
-}
-
-.pagina-hero-slideshow img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0;
-  animation: paginaHeroFade 20s infinite;
-}
-
-.pagina-hero-slideshow img:nth-child(1) { animation-delay: 0s; }
-.pagina-hero-slideshow img:nth-child(2) { animation-delay: 5s; }
-.pagina-hero-slideshow img:nth-child(3) { animation-delay: 10s; }
-.pagina-hero-slideshow img:nth-child(4) { animation-delay: 15s; }
-
-@keyframes paginaHeroFade {
-  0%   { opacity: 0; }
-  4%   { opacity: 1; }
-  21%  { opacity: 1; }
-  25%  { opacity: 0; }
-  100% { opacity: 0; }
-}
 
 .pagina-hero-overlay {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(circle at top right, rgba(212,175,55,0.22), transparent 35%),
-    linear-gradient(135deg, rgba(5,5,5,0.86), rgba(27,19,13,0.8) 60%, rgba(48,33,17,0.72));
+  background: linear-gradient(90deg, rgba(0,0,0,0.78), rgba(0,0,0,0.5) 55%, rgba(0,0,0,0.3));
   z-index: -2;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .pagina-hero-slideshow img {
-    animation: none;
-  }
-
-  .pagina-hero-slideshow img:first-child {
-    opacity: 1;
-  }
 }
 
 .pagina-hero h2 {
   font-size: 56px;
-  font-weight: 400;
+  font-weight: 300;
   line-height: 1.08;
   max-width: 880px;
   margin: 22px 0;
@@ -904,48 +807,6 @@ nav a.nav-botao:hover {
   line-height: 1.6;
 }
 
-.servicos-detalhados {
-  padding: 80px 8%;
-  background: #f8f9fb;
-}
-
-.servico-linha {
-  background: white;
-  border: 1px solid rgba(212,175,55,0.22);
-  border-radius: 18px;
-  padding: 34px;
-  margin-bottom: 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
-  transition: 0.3s;
-  scroll-margin-top: 120px;
-}
-
-.servico-linha:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 18px 42px rgba(0,0,0,0.11);
-}
-
-.servico-texto {
-  max-width: 760px;
-}
-
-.servico-linha h3 {
-  font-size: 28px;
-  color: #111;
-  margin-bottom: 12px;
-}
-
-.servico-linha p {
-  color: #555;
-  font-size: 17px;
-  line-height: 1.6;
-  max-width: 750px;
-}
-
 .botao-servico {
   display: inline-flex;
   align-items: center;
@@ -953,20 +814,17 @@ nav a.nav-botao:hover {
   background: #d4af37;
   color: #050505;
   padding: 13px 24px;
-  border-radius: 999px;
+  border-radius: 6px;
   text-decoration: none;
   font-weight: 700;
   font-size: 15px;
   white-space: nowrap;
-  box-shadow: 0 10px 24px rgba(212,175,55,0.22);
   transition: 0.3s;
 }
 
 .botao-servico:hover {
   background: #050505;
   color: #d4af37;
-  transform: translateY(-3px);
-  box-shadow: 0 16px 34px rgba(0,0,0,0.18);
 }
 
 /* SERVIÇOS: blocos grandes com foto */
@@ -991,7 +849,7 @@ nav a.nav-botao:hover {
 
 .servico-numero {
   display: block;
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: 'Inter', Arial, sans-serif;
   font-size: 64px;
   font-weight: 300;
   line-height: 1;
@@ -1039,9 +897,8 @@ nav a.nav-botao:hover {
   position: relative;
   height: 400px;
   border: 2px solid var(--cor);
-  border-radius: 18px;
+  border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
 }
 
 .servico-destaque-foto img {
@@ -1052,7 +909,7 @@ nav a.nav-botao:hover {
 }
 
 .servico-destaque:hover .servico-destaque-foto img {
-  transform: scale(1.05);
+  transform: scale(1.03);
 }
 
 /* SERVIÇOS: como funciona (etapas) */
@@ -1070,15 +927,17 @@ nav a.nav-botao:hover {
 
 .etapa {
   background: #fff;
-  border-top: 4px solid #d4af37;
-  border-radius: 14px;
+  border-top: 3px solid #d4af37;
+  border-radius: 10px;
   padding: 28px 24px 30px;
-  box-shadow: 0 10px 28px rgba(0,0,0,0.06);
+  border-right: 1px solid #e4e4e4;
+  border-bottom: 1px solid #e4e4e4;
+  border-left: 1px solid #e4e4e4;
 }
 
 .etapa-numero {
   display: block;
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: 'Inter', Arial, sans-serif;
   font-size: 46px;
   font-weight: 300;
   color: #8a6d12;
@@ -1154,7 +1013,7 @@ nav a.nav-botao:hover {
 
 .marco-rotulo {
   display: block;
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: 'Inter', Arial, sans-serif;
   font-size: 34px;
   font-weight: 300;
   color: #8a6d12;
@@ -1186,9 +1045,9 @@ nav a.nav-botao:hover {
 }
 
 .mvv-bloco {
-  background: linear-gradient(145deg, #21170f, #050505);
+  background: #1b1b1b;
   border: 1px solid rgba(212,175,55,0.35);
-  border-radius: 18px;
+  border-radius: 10px;
   padding: 36px;
 }
 
@@ -1243,21 +1102,20 @@ nav a.nav-botao:hover {
   padding: 28px 24px;
   background: var(--fundo);
   color: var(--texto);
-  border-radius: 18px;
+  border-radius: 10px;
   transition: 0.35s;
 }
 
 .pilar:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+  filter: brightness(1.08);
 }
 
 .pilar-palavra {
-  font-family: 'Fraunces', Georgia, serif;
-  font-size: 34px;
-  font-weight: 300;
-  line-height: 1.05;
-  letter-spacing: 1px;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: 0;
 }
 
 .pilar p {
@@ -1292,9 +1150,9 @@ nav a.nav-botao:hover {
 
 .pessoa-foto {
   height: 380px;
-  border-radius: 18px;
+  border-radius: 10px;
   overflow: hidden;
-  background: linear-gradient(145deg, #21170f, #050505);
+  background: #1b1b1b;
   border: 1px solid rgba(212,175,55,0.35);
   display: flex;
   align-items: center;
@@ -1308,7 +1166,7 @@ nav a.nav-botao:hover {
 }
 
 .pessoa-vazia {
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: 'Inter', Arial, sans-serif;
   font-size: 80px;
   font-weight: 300;
   letter-spacing: 6px;
@@ -1376,7 +1234,7 @@ nav a.nav-botao:hover {
   margin-top: 10px;
   background: #25D366;
   padding: 10px 18px;
-  border-radius: 999px;
+  border-radius: 6px;
   color: white !important;
   font-weight: bold;
 }
@@ -1403,10 +1261,9 @@ nav a.nav-botao:hover {
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
   z-index: 2000;
   transition: 0.3s;
-  animation: pulseWhatsApp 2s infinite;
 }
 
 .whatsapp-float img {
@@ -1433,7 +1290,6 @@ nav a.nav-botao:hover {
 
 .whatsapp-float:hover {
   transform: scale(1.08);
-  animation: none;
 }
 
 .whatsapp-float:hover span {
@@ -1445,27 +1301,13 @@ nav a.nav-botao:hover {
 
 .reveal {
   opacity: 0;
-  transform: translateY(45px);
-  transition: all 0.8s ease;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
 }
 
 .reveal.ativo {
   opacity: 1;
   transform: translateY(0);
-}
-
-@keyframes pulseWhatsApp {
-  0% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
-  }
-
-  70% {
-    box-shadow: 0 0 0 18px rgba(37, 211, 102, 0);
-  }
-
-  100% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-  }
 }
 
 @keyframes fadeUp {
@@ -1560,11 +1402,6 @@ nav a.nav-botao:hover {
 }
 
 @media (max-width: 800px) {
-  .servico-linha {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
   .pagina-hero h2 {
     font-size: 36px;
   }

@@ -21,19 +21,15 @@ export const videosInicio = [
 // Vídeo do topo da página Contato.
 export const videoContato = video('londres-noturna');
 
-// Fotos que se alternam no topo das páginas Serviços e Sobre.
-// ATENÇÃO: a animação no style.css foi calculada para exatamente 4 fotos.
-// Pode trocar as fotos à vontade; para mudar a quantidade, ajuste o CSS junto.
-export const fotosServicos = [
-  '/images/cidades/nova-york.jpg',
-  '/images/cidades/skyline-noite.jpg',
-  '/images/cidades/dubai.jpg',
-  '/images/cidades/sao-paulo.jpg',
+// Vídeos que se alternam no topo das páginas Serviços e Sobre.
+export const videosServicos = [
+  video('londres-tower-bridge'),
+  video('xangai-arranha-ceus'),
+  video('nova-york-anoitecer'),
 ];
 
-export const fotosSobre = [
-  '/images/cidades/dubai.jpg',
-  '/images/cidades/sao-paulo.jpg',
-  '/images/cidades/nova-york.jpg',
-  '/images/cidades/skyline-noite.jpg',
+export const videosSobre = [
+  video('sydney-porto'),
+  video('rio-praia'),
+  video('singapura-noite'),
 ];

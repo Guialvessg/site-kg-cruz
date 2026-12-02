@@ -64,11 +64,16 @@
 ] %}
 
 <section class="pagina-hero">
-  <div class="pagina-hero-slideshow">
-    <img src="{{ url_for('static', filename='images/cidades/roma-coliseu.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/xangai-noite.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/paris-torre-eiffel.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/nova-york.jpg') }}" alt="">
+  <div class="hero-video-rotator">
+    <video class="hero-video is-active" autoplay muted loop playsinline poster="{{ url_for('static', filename='images/cidades/sydney-porto.jpg') }}">
+      <source src="{{ url_for('static', filename='videos/sydney-porto.mp4') }}" type="video/mp4">
+    </video>
+    <video class="hero-video" autoplay muted loop playsinline poster="{{ url_for('static', filename='images/cidades/rio-praia.jpg') }}">
+      <source src="{{ url_for('static', filename='videos/rio-praia.mp4') }}" type="video/mp4">
+    </video>
+    <video class="hero-video" autoplay muted loop playsinline poster="{{ url_for('static', filename='images/cidades/singapura-noite.jpg') }}">
+      <source src="{{ url_for('static', filename='videos/singapura-noite.mp4') }}" type="video/mp4">
+    </video>
   </div>
   <div class="pagina-hero-overlay"></div>
 
@@ -317,6 +322,8 @@
     }
   });
 </script>
+
+<script src="{{ url_for('static', filename='js/rotador.js') }}"></script>
 
 </body>
 </html>

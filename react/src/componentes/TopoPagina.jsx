@@ -2,6 +2,7 @@
 import MarcaDagua from './MarcaDagua.jsx';
 
 // "fundo" recebe o que vai atrás do texto: um carrossel de fotos ou um vídeo.
+// "titulo" pode ter <strong> para destacar uma palavra em dourado.
 export default function TopoPagina({ fundo, subtitulo, titulo, texto }) {
   return (
     <section className="pagina-hero">
