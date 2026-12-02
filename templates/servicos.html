@@ -34,80 +34,150 @@
   </nav>
 </header>
 
+{# ------------------------------------------------------------------
+   LISTAS DE CONTEÚDO (edite aqui para trocar os textos da página)
+   ATENÇÃO: os itens "inclui" e as ETAPAS são RASCUNHO, ainda não confirmados.
+   ------------------------------------------------------------------ #}
+{% set servicos = [
+  {'id': 'abertura', 'titulo': 'Abertura de Empresa', 'cor': '#1a1a1a', 'foto': 'paris-torre-eiffel.jpg', 'botao': 'Solicitar abertura',
+   'descricao': 'Auxiliamos na abertura do CNPJ, escolha do melhor enquadramento, definição do regime tributário e organização inicial da empresa.',
+   'inclui': ['Escolha do enquadramento e do regime tributário', 'Abertura do CNPJ e registros necessários', 'Licenças e alvarás', 'Orientação para os primeiros passos']},
+  {'id': 'contabilidade', 'titulo': 'Contabilidade Mensal', 'cor': '#6b5210', 'foto': 'singapura-marina-bay.jpg', 'botao': 'Falar com contador',
+   'descricao': 'Cuidamos das obrigações contábeis, fiscais e trabalhistas para manter sua empresa regular, segura e organizada.',
+   'inclui': ['Escrituração contábil e fiscal', 'Apuração de impostos', 'Folha de pagamento e obrigações trabalhistas', 'Relatórios para acompanhar o negócio']},
+  {'id': 'regularizacao', 'titulo': 'Regularização Empresarial', 'cor': '#a07f19', 'foto': 'londres-big-ben.jpg', 'botao': 'Regularizar empresa',
+   'descricao': 'Atuamos com alterações contratuais, baixa de empresa, licenças, alvarás e regularização de pendências empresariais.',
+   'inclui': ['Alterações contratuais', 'Baixa de empresa', 'Licenças e alvarás', 'Regularização de pendências']},
+  {'id': 'consultoria', 'titulo': 'Consultoria Tributária', 'cor': '#d4af37', 'foto': 'sydney-ponte.jpg', 'botao': 'Solicitar consultoria',
+   'descricao': 'Analisamos a realidade da sua empresa para identificar oportunidades, reduzir riscos e melhorar a gestão tributária.',
+   'inclui': ['Análise do regime tributário', 'Planejamento tributário', 'Identificação de riscos e oportunidades', 'Orientação para decisões do negócio']},
+] %}
+
+{% set etapas = [
+  {'titulo': 'Conversa inicial', 'texto': 'Entendemos o momento da sua empresa e o que você precisa.'},
+  {'titulo': 'Diagnóstico',      'texto': 'Analisamos a situação fiscal, contábil e trabalhista.'},
+  {'titulo': 'Execução',         'texto': 'Cuidamos das obrigações e da documentação, com os prazos em dia.'},
+  {'titulo': 'Acompanhamento',   'texto': 'Seguimos por perto para orientar as decisões do dia a dia.'},
+] %}
+
+
 <section class="pagina-hero">
   <div class="pagina-hero-slideshow">
-    <img src="{{ url_for('static', filename='images/cidades/nova-york.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/skyline-noite.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/dubai.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/sao-paulo.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/paris-torre-eiffel.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/singapura-marina-bay.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/londres-big-ben.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/sydney-ponte.jpg') }}" alt="">
   </div>
   <div class="pagina-hero-overlay"></div>
 
   <img class="marca-dagua marca-dagua--topo-esquerda" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
 
   <span class="subtitulo">Nossos Serviços</span>
-  <h2>Soluções contábeis completas para sua empresa</h2>
+  <h2>Soluções contábeis <strong>completas</strong> para a sua empresa</h2>
   <p>Atendimento estratégico para abertura, organização, regularização e crescimento empresarial.</p>
 </section>
 
-<section class="servicos-detalhados">
-
-  <div class="servico-linha" id="abertura">
-    <div class="servico-texto">
-      <h3>Abertura de Empresa</h3>
-      <p>
-        Auxiliamos na abertura do CNPJ, escolha do melhor enquadramento, definição do regime tributário
-        e organização inicial da empresa.
-      </p>
+<section class="faixa reveal">
+  <div class="faixa-destaques">
+    <div>
+      <h3>+ Clareza</h3>
+      <p>Linguagem simples, sem complicação.</p>
     </div>
 
-    <a class="botao-servico" href="https://wa.me/5511952958968" target="_blank">
-      Solicitar abertura
-    </a>
-  </div>
-
-  <div class="servico-linha" id="contabilidade">
-    <div class="servico-texto">
-      <h3>Contabilidade Mensal</h3>
-      <p>
-        Cuidamos das obrigações contábeis, fiscais e trabalhistas para manter sua empresa regular,
-        segura e organizada.
-      </p>
+    <div>
+      <h3>+ Prazos</h3>
+      <p>Obrigações sempre em dia.</p>
     </div>
 
-    <a class="botao-servico" href="https://wa.me/5511952958968" target="_blank">
-      Falar com contador
-    </a>
+    <div>
+      <h3>+ Suporte</h3>
+      <p>Atendimento direto e próximo.</p>
+    </div>
   </div>
 
-  <div class="servico-linha" id="regularizacao">
-    <div class="servico-texto">
-      <h3>Regularização Empresarial</h3>
-      <p>
-        Atuamos com alterações contratuais, baixa de empresa, licenças, alvarás e regularização
-        de pendências empresariais.
-      </p>
+  <a class="faixa-chamada" href="/contato">
+    Não sabe qual serviço escolher?<br>
+    <strong>Fale com a gente</strong>
+  </a>
+</section>
+
+<div class="barra-cores" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<section class="servicos-lista">
+  <div class="secao-topo">
+    <h2>Nossos<br><strong>serviços</strong></h2>
+
+    <p>
+      <strong>Do primeiro CNPJ à consultoria tributária:</strong> cada serviço
+      pensado para acompanhar a sua empresa em todas as fases.
+    </p>
+  </div>
+
+  {% for servico in servicos %}
+  <article class="servico-destaque" id="{{ servico.id }}" style="--cor: {{ servico.cor }}">
+    <div class="servico-destaque-texto">
+      <span class="solucao-quadro"></span>
+      <span class="servico-numero">0{{ loop.index }}</span>
+      <h3>{{ servico.titulo }}</h3>
+      <p>{{ servico.descricao }}</p>
+
+      <ul class="servico-inclui">
+        {% for item in servico.inclui %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+
+      <a class="botao-servico" href="https://wa.me/5511952958968" target="_blank">{{ servico.botao }}</a>
     </div>
 
-    <a class="botao-servico" href="https://wa.me/5511952958968" target="_blank">
-      Regularizar empresa
-    </a>
-  </div>
-
-  <div class="servico-linha" id="consultoria">
-    <div class="servico-texto">
-      <h3>Consultoria Tributária</h3>
-      <p>
-        Analisamos a realidade da sua empresa para identificar oportunidades, reduzir riscos e melhorar
-        a gestão tributária.
-      </p>
+    <div class="servico-destaque-foto">
+      <img src="{{ url_for('static', filename='images/cidades/' ~ servico.foto) }}" alt="" loading="lazy">
     </div>
+  </article>
+  {% endfor %}
+</section>
 
-    <a class="botao-servico" href="https://wa.me/5511952958968" target="_blank">
-      Solicitar consultoria
-    </a>
+<section class="etapas reveal">
+  <div class="secao-topo">
+    <h2>Como<br><strong>funciona</strong></h2>
+
+    <p>
+      <strong>Um caminho simples</strong> para colocar a contabilidade da sua empresa em ordem.
+    </p>
   </div>
 
+  <div class="etapas-grid">
+    {% for etapa in etapas %}
+    <div class="etapa">
+      <span class="etapa-numero">0{{ loop.index }}</span>
+      <h3>{{ etapa.titulo }}</h3>
+      <p>{{ etapa.texto }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% include '_segmentos.html' %}
+
+<section class="contato reveal">
+  <img class="marca-dagua marca-dagua--topo-esquerda" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
+
+  <div class="contato-box">
+    <span class="subtitulo">Fale conosco</span>
+
+    <h2>Pronto para escolher o serviço certo?</h2>
+
+    <p>
+      Conte para a KG Cruz Assessoria Contábil o momento da sua empresa e receba uma orientação personalizada.
+    </p>
+
+    <a class="botao-whatsapp" href="https://wa.me/5511952958968" target="_blank">
+      <img src="{{ url_for('static', filename='images/whatsapp.png') }}" alt="WhatsApp">
+      Chamar no WhatsApp
+    </a>
+  </div>
 </section>
 
 <footer class="footer">

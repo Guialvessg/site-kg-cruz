@@ -1,0 +1,45 @@
+{# ------------------------------------------------------------------
+   BLOCO REAPROVEITÁVEL: carrossel "Segmentos de atuação".
+   As páginas chamam este arquivo com {% include '_segmentos.html' %}.
+   ATENÇÃO: os SEGMENTOS abaixo são um RASCUNHO, ainda não confirmado.
+   ------------------------------------------------------------------ #}
+{% set segmentos = [
+  {'nome': 'Comércio e varejo',      'foto': 'paris-torre-eiffel.jpg'},
+  {'nome': 'Serviços',               'foto': 'skyline-noite.jpg'},
+  {'nome': 'Tecnologia',             'foto': 'toquio-torre.jpg'},
+  {'nome': 'Saúde e bem-estar',      'foto': 'por-do-sol-cidade.jpg'},
+  {'nome': 'Construção civil',       'foto': 'xangai-noite.jpg'},
+  {'nome': 'Indústria',              'foto': 'singapura-marina-bay.jpg'},
+  {'nome': 'Alimentação',            'foto': 'roma-coliseu.jpg'},
+  {'nome': 'Profissionais liberais', 'foto': 'londres-big-ben.jpg'},
+] %}
+
+<section class="segmentos reveal" id="segmentos">
+  <div class="secao-topo">
+    <h2><strong>Segmentos</strong><br>de atuação</h2>
+
+    <p>
+      <strong>Contabilidade com visão de negócio</strong> para empresas de diferentes áreas,
+      com atendimento próximo e linguagem clara.
+    </p>
+  </div>
+
+  <div class="carrossel">
+    <div class="carrossel-trilho">
+      {# A lista é desenhada 2 vezes: a segunda cópia faz o loop parecer infinito. #}
+      {% for copia in range(2) %}
+        {% for segmento in segmentos %}
+      <a class="cartao-segmento"
+         href="https://wa.me/5511952958968?text={{ ('Olá, gostaria de falar sobre contabilidade para o segmento: ' ~ segmento.nome) | urlencode }}"
+         target="_blank"
+         {% if copia == 1 %}aria-hidden="true" tabindex="-1"{% endif %}>
+        <img src="{{ url_for('static', filename='images/cartoes/' ~ segmento.foto) }}" alt="" loading="lazy">
+        <span>{{ segmento.nome }}</span>
+      </a>
+        {% endfor %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <p class="carrossel-dica">Deslize para o lado para ver todos →</p>
+</section>

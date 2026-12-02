@@ -34,80 +34,200 @@
   </nav>
 </header>
 
+{# ------------------------------------------------------------------
+   LISTAS DE CONTEÚDO (edite aqui para trocar os textos da página)
+   ATENÇÃO: a HISTÓRIA (troque "rotulo" por anos reais), a VISÃO e a
+   EQUIPE são RASCUNHOS. Para colocar a foto de uma pessoa, troque
+   'foto': None pelo nome do arquivo, ex.: 'foto': 'socio-1.jpg'
+   (e salve o arquivo na pasta static/images/equipe/).
+   ------------------------------------------------------------------ #}
+{% set marcos = [
+  {'rotulo': 'O começo', 'titulo': 'Um propósito claro',
+   'texto': 'A KG Cruz nasceu para aproximar o empresário da sua contabilidade, trocando burocracia e linguagem complicada por clareza e atendimento próximo.'},
+  {'rotulo': 'A evolução', 'titulo': 'Mais serviços, mais fases',
+   'texto': 'Ampliamos os serviços para acompanhar empresas em diferentes fases, da abertura do CNPJ até a consultoria tributária de negócios já consolidados.'},
+  {'rotulo': 'Hoje', 'titulo': 'Segurança e crescimento',
+   'texto': 'Atendemos com foco em segurança fiscal e crescimento sustentável, sempre de forma próxima e consultiva.'},
+] %}
+
+{% set pilares = [
+  {'a': 'TRANS', 'b': 'PARÊNCIA', 'titulo': 'Transparência', 'frase': 'Comunicação direta e sem jargões, para você entender cada decisão sobre a sua empresa.', 'fundo': '#050505', 'texto': '#ffffff'},
+  {'a': 'COMPRO', 'b': 'MISSO', 'titulo': 'Compromisso', 'frase': 'Prazos e obrigações cumpridos com atenção, evitando riscos e multas desnecessárias.', 'fundo': '#3a2f1a', 'texto': '#ffffff'},
+  {'a': 'PROXI', 'b': 'MIDADE', 'titulo': 'Proximidade', 'frase': 'Atendimento consultivo, acompanhando de perto a realidade de cada cliente.', 'fundo': '#8a6d12', 'texto': '#ffffff'},
+  {'a': 'ATUALI', 'b': 'ZAÇÃO', 'titulo': 'Atualização constante', 'frase': 'Acompanhamos as mudanças na legislação para manter a sua empresa em conformidade.', 'fundo': '#d4af37', 'texto': '#050505'},
+] %}
+
+{% set equipe = [
+  {'nome': 'Nome do sócio(a)', 'cargo': 'Sócio(a) fundador(a)', 'foto': None},
+  {'nome': 'Nome do sócio(a)', 'cargo': 'Sócio(a)', 'foto': None},
+  {'nome': 'Nome do sócio(a)', 'cargo': 'Sócio(a)', 'foto': None},
+] %}
+
 <section class="pagina-hero">
   <div class="pagina-hero-slideshow">
-    <img src="{{ url_for('static', filename='images/cidades/dubai.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/sao-paulo.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/roma-coliseu.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/xangai-noite.jpg') }}" alt="">
+    <img src="{{ url_for('static', filename='images/cidades/paris-torre-eiffel.jpg') }}" alt="">
     <img src="{{ url_for('static', filename='images/cidades/nova-york.jpg') }}" alt="">
-    <img src="{{ url_for('static', filename='images/cidades/skyline-noite.jpg') }}" alt="">
   </div>
   <div class="pagina-hero-overlay"></div>
 
   <img class="marca-dagua marca-dagua--topo-esquerda" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
 
   <span class="subtitulo">Quem somos</span>
-  <h2>Uma assessoria contábil pensada para o crescimento da sua empresa</h2>
+  <h2>Uma assessoria contábil pensada para o <strong>crescimento</strong> da sua empresa</h2>
   <p>Conheça a história, a missão e os valores que guiam o trabalho da KG Cruz.</p>
 </section>
 
-<section class="sobre reveal">
+<section class="faixa reveal">
+  <div class="faixa-destaques">
+    <div>
+      <h3>+ Proximidade</h3>
+      <p>Atendimento consultivo.</p>
+    </div>
+
+    <div>
+      <h3>+ Transparência</h3>
+      <p>Comunicação direta e clara.</p>
+    </div>
+
+    <div>
+      <h3>+ Compromisso</h3>
+      <p>Prazos e obrigações em dia.</p>
+    </div>
+  </div>
+
+  <a class="faixa-chamada" href="/contato">
+    Quer conversar com a gente?<br>
+    <strong>Fale com a KG Cruz</strong>
+  </a>
+</section>
+
+<div class="barra-cores" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<section class="apresentacao reveal">
+  <div class="secao-topo">
+    <h2>Contabilidade<br>com <strong>visão de negócio</strong></h2>
+
+    <div class="apresentacao-texto">
+      <p>
+        A KG Cruz Assessoria Contábil nasceu com o propósito de aproximar o empresário
+        da sua contabilidade, trocando burocracia e linguagem complicada por clareza e
+        atendimento próximo.
+      </p>
+
+      <p>
+        Nosso objetivo é transformar obrigações fiscais em <strong>organização, previsibilidade
+        e crescimento</strong> para o seu negócio.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="historia reveal">
+  <div class="secao-topo">
+    <h2>Nossa<br><strong>história</strong></h2>
+
+    <p>Uma trajetória construída com foco em <strong>clareza, segurança e proximidade</strong>.</p>
+  </div>
+
+  <div class="linha-tempo">
+    {% for marco in marcos %}
+    <div class="marco">
+      <span class="marco-rotulo">{{ marco.rotulo }}</span>
+      <h3>{{ marco.titulo }}</h3>
+      <p>{{ marco.texto }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="mvv reveal">
   <img class="marca-dagua marca-dagua--base-direita" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
 
-  <div class="sobre-text">
-    <span class="subtitulo">Nossa história</span>
-    <h2>Contabilidade com visão de negócio.</h2>
-
-    <p>
-      A KG Cruz Assessoria Contábil nasceu com o propósito de aproximar o empresário
-      da sua contabilidade, trocando burocracia e linguagem complicada por clareza e
-      atendimento próximo.
-    </p>
-
-    <p>
-      Ao longo do tempo, ampliamos nossos serviços para acompanhar empresas em
-      diferentes fases — desde a abertura do CNPJ até a consultoria tributária de
-      negócios já consolidados — sempre com foco em segurança fiscal e crescimento
-      sustentável.
-    </p>
-  </div>
-
-  <div class="sobre-box">
-    <h3>Nossa missão</h3>
-    <ul>
-      <li>Simplificar a contabilidade para o dia a dia do empresário</li>
-      <li>Garantir regularidade fiscal, contábil e trabalhista</li>
-      <li>Oferecer orientação clara para decisões de negócio</li>
-      <li>Construir relações de confiança de longo prazo</li>
-    </ul>
-  </div>
-</section>
-
-<section class="publico reveal">
-  <span class="subtitulo">O que nos guia</span>
-  <h2>Nossos valores</h2>
-
-  <div class="publico-grid">
-    <div class="publico-card">
-      <h3>Transparência</h3>
-      <p>Comunicação direta e sem jargões, para que você entenda cada decisão sobre sua empresa.</p>
+  <div class="mvv-grid">
+    <div class="mvv-bloco">
+      <span class="subtitulo">Missão</span>
+      <h3>Simplificar a contabilidade</h3>
+      <p>
+        Simplificar a contabilidade para o dia a dia do empresário, garantindo regularidade
+        fiscal, contábil e trabalhista e oferecendo orientação clara para decisões de negócio.
+      </p>
     </div>
 
-    <div class="publico-card">
-      <h3>Compromisso</h3>
-      <p>Prazos e obrigações cumpridos com atenção, evitando riscos e multas desnecessárias.</p>
+    <div class="mvv-bloco">
+      <span class="subtitulo">Visão</span>
+      <h3>Referência em confiança</h3>
+      <p>
+        Ser a assessoria contábil em que o empresário confia para crescer com segurança,
+        construindo relações de longo prazo.
+      </p>
     </div>
 
-    <div class="publico-card">
-      <h3>Proximidade</h3>
-      <p>Atendimento consultivo, acompanhando de perto a realidade de cada cliente.</p>
-    </div>
-
-    <div class="publico-card">
-      <h3>Atualização constante</h3>
-      <p>Acompanhamos mudanças na legislação para manter sua empresa sempre em conformidade.</p>
+    <div class="mvv-bloco">
+      <span class="subtitulo">Valores</span>
+      <h3>O que nos guia</h3>
+      <ul>
+        <li>Transparência</li>
+        <li>Compromisso</li>
+        <li>Proximidade</li>
+        <li>Atualização constante</li>
+      </ul>
     </div>
   </div>
 </section>
+
+<section class="pilares reveal">
+  <div class="secao-topo">
+    <h2>Os pilares<br>da <strong>nossa cultura</strong></h2>
+
+    <p>
+      <strong>Valores que viram atitude</strong> no atendimento a cada cliente.
+    </p>
+  </div>
+
+  <div class="pilares-grid">
+    {% for pilar in pilares %}
+    <div class="pilar" style="--fundo: {{ pilar.fundo }}; --texto: {{ pilar.texto }}">
+      <span class="pilar-palavra">{{ pilar.a }}<br>{{ pilar.b }}</span>
+      <p>{{ pilar.frase }}</p>
+      <h3>{{ pilar.titulo }}</h3>
+      <span class="pilar-seta">→</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="equipe reveal">
+  <div class="secao-topo">
+    <h2>Quem cuida<br><strong>da sua empresa</strong></h2>
+
+    <p>
+      <strong>Pessoas de verdade</strong> por trás de cada atendimento: conheça quem
+      está à frente da KG Cruz.
+    </p>
+  </div>
+
+  <div class="equipe-grid">
+    {% for pessoa in equipe %}
+    <div class="pessoa">
+      <div class="pessoa-foto">
+        {% if pessoa.foto %}
+        <img src="{{ url_for('static', filename='images/equipe/' ~ pessoa.foto) }}" alt="{{ pessoa.nome }}" loading="lazy">
+        {% else %}
+        <span class="pessoa-vazia" aria-hidden="true">KG</span>
+        {% endif %}
+      </div>
+      <h3>{{ pessoa.nome }}</h3>
+      <p>{{ pessoa.cargo }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% include '_solucoes.html' %}
 
 <section class="contato reveal">
   <img class="marca-dagua marca-dagua--topo-esquerda" src="{{ url_for('static', filename='images/marca-dagua.png') }}" alt="">
