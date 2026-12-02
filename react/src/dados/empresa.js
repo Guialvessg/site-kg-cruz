@@ -3,7 +3,7 @@
 
 export const empresa = {
   nome: 'KG Cruz Assessoria Contábil',
-  nomeCabecalho: 'KG CRUZ ASSESSORIA CONTÁBIL',
+  nomeCabecalho: 'KG CRUZ',
   descricaoRodape:
     'Assessoria contábil estratégica para empresas que buscam segurança, organização fiscal e crescimento sustentável.',
   cidade: 'São Paulo – SP',

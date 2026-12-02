@@ -79,9 +79,15 @@ header.scrolled::before {
 }
 
 .logo-area h1 {
-  font-size: 20px;
-  letter-spacing: 1.5px;
-  color: #d4af37;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: #ffffff;
+  /* linha fina dourada separando o logo do nome */
+  padding-left: 16px;
+  border-left: 2px solid #d4af37;
+  line-height: 1;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
 }
 
 nav {
@@ -236,11 +242,12 @@ nav a.nav-botao:hover {
 }
 
 .hero-text h2 {
-  font-size: 56px;
+  font-size: 48px;
   font-weight: 300;
-  line-height: 1.08;
+  line-height: 1.1;
   margin: 22px 0;
   max-width: 880px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.5);
 }
 
 .hero-text h2 strong {
@@ -250,10 +257,11 @@ nav a.nav-botao:hover {
 
 .hero-text p {
   color: #ddd;
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.6;
   max-width: 720px;
   margin-bottom: 34px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
 }
 
 .hero-buttons {
@@ -788,11 +796,12 @@ nav a.nav-botao:hover {
 }
 
 .pagina-hero h2 {
-  font-size: 56px;
+  font-size: 48px;
   font-weight: 300;
-  line-height: 1.08;
+  line-height: 1.1;
   max-width: 880px;
   margin: 22px 0;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.5);
 }
 
 .pagina-hero h2 strong {
@@ -802,9 +811,10 @@ nav a.nav-botao:hover {
 
 .pagina-hero p {
   color: #dddddd;
-  font-size: 20px;
+  font-size: 18px;
   max-width: 700px;
   line-height: 1.6;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
 }
 
 .botao-servico {
@@ -1527,7 +1537,7 @@ nav a.nav-botao:hover {
 
 @media (max-width: 800px) {
   .pagina-hero h2 {
-    font-size: 36px;
+    font-size: 34px;
   }
 }
 
@@ -1562,7 +1572,7 @@ nav a.nav-botao:hover {
   }
 
   .hero-text h2 {
-    font-size: 38px;
+    font-size: 34px;
   }
 
   .solucoes-grid,
@@ -1580,7 +1590,7 @@ nav a.nav-botao:hover {
   }
 
   .pagina-hero h2 {
-    font-size: 38px;
+    font-size: 34px;
   }
 
   .servico-destaque h3 {
@@ -1605,8 +1615,9 @@ nav a.nav-botao:hover {
   }
 
   .logo-area h1 {
-    font-size: 15px;
-    letter-spacing: 1px;
+    font-size: 20px;
+    letter-spacing: 4px;
+    padding-left: 12px;
   }
 
   .nav-item {
