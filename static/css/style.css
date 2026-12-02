@@ -625,8 +625,9 @@ nav a.nav-botao:hover {
   width: 100%;
   height: 62%;
   object-fit: cover;
-  -webkit-mask-image: linear-gradient(transparent, #000 45%);
-  mask-image: linear-gradient(transparent, #000 45%);
+  /* degradê curto: só suaviza o encontro da foto com o texto (antes ia até 45%) */
+  -webkit-mask-image: linear-gradient(transparent, #000 16%);
+  mask-image: linear-gradient(transparent, #000 16%);
   transition: transform 0.6s ease;
 }
 
