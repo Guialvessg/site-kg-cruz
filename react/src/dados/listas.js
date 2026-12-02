@@ -25,14 +25,14 @@ export const destaquesSobre = [
 // ATENÇÃO: esta lista é um RASCUNHO, ainda não confirmada.
 // foto: arquivo em static/images/cartoes/
 export const segmentos = [
-  { nome: 'Comércio e varejo', foto: 'paris-torre-eiffel.jpg' },
-  { nome: 'Serviços', foto: 'skyline-noite.jpg' },
-  { nome: 'Tecnologia', foto: 'toquio-torre.jpg' },
-  { nome: 'Saúde e bem-estar', foto: 'por-do-sol-cidade.jpg' },
-  { nome: 'Construção civil', foto: 'xangai-noite.jpg' },
-  { nome: 'Indústria', foto: 'singapura-marina-bay.jpg' },
-  { nome: 'Alimentação', foto: 'roma-coliseu.jpg' },
-  { nome: 'Profissionais liberais', foto: 'londres-big-ben.jpg' },
+  { nome: 'Comércio e varejo', foto: 'comercio-loja-roupas.jpg' },
+  { nome: 'Serviços', foto: 'servicos-equipe-reuniao.jpg' },
+  { nome: 'Tecnologia', foto: 'tecnologia-programador.jpg' },
+  { nome: 'Saúde e bem-estar', foto: 'saude-medica.jpg' },
+  { nome: 'Construção civil', foto: 'construcao-obra-guindastes.jpg' },
+  { nome: 'Indústria', foto: 'industria-fabrica.jpg' },
+  { nome: 'Alimentação', foto: 'alimentacao-restaurante.jpg' },
+  { nome: 'Profissionais liberais', foto: 'profissional-escritorio.jpg' },
 ];
 
 // Caixa "Por que escolher a KG Cruz?" (página Início).
