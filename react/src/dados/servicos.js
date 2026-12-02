@@ -70,12 +70,12 @@ export const servicos = [
       'Orientação para evitar a malha fina',
       'Retificação de declarações já enviadas',
     ],
-    foto: 'imposto-renda-formularios.jpg',
+    foto: 'imposto-renda-contadora.jpg',
     cor: '#8a6d12',
     textoBotao: 'Declarar meu Imposto de Renda',
     mensagem:
       'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de ajuda com o *Imposto de Renda*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Tipo de declaração (pessoa física ou empresa):\n• Ano que preciso declarar:\n• Já enviei declarações antes? (sim ou não):\n\nAguardo o retorno. Obrigado(a)!',
-    cartao: { titulo: 'Imposto', subtitulo: 'de renda', foto: 'imposto-renda-formularios.jpg', cor: '#8a6d12' },
+    cartao: { titulo: 'Imposto', subtitulo: 'de renda', foto: 'imposto-renda-contadora.jpg', cor: '#8a6d12' },
   },
   {
     id: 'regularizacao',
@@ -88,12 +88,12 @@ export const servicos = [
       'Regularização de pendências',
       'Orientação para manter tudo em dia',
     ],
-    foto: 'regularizacao-documento-carimbo.jpg',
+    foto: 'regularizacao-mesa-documentos.jpg',
     cor: '#a07f19',
     textoBotao: 'Regularizar empresa',
     mensagem:
       'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de atendimento para *regularização empresarial*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Nome da empresa ou CNPJ:\n• Situação (pendências, alvarás, licenças etc.):\n• Cidade:\n\nAguardo o retorno. Obrigado(a)!',
-    cartao: { titulo: 'Regularização', subtitulo: 'empresarial', foto: 'regularizacao-documento-carimbo.jpg', cor: '#a07f19' },
+    cartao: { titulo: 'Regularização', subtitulo: 'empresarial', foto: 'regularizacao-mesa-documentos.jpg', cor: '#a07f19' },
   },
   {
     id: 'consultoria',
@@ -106,11 +106,11 @@ export const servicos = [
       'Identificação de riscos e oportunidades',
       'Orientação para decisões do negócio',
     ],
-    foto: 'consultoria-graficos.jpg',
+    foto: 'consultoria-reuniao.jpg',
     cor: '#d4af37',
     textoBotao: 'Solicitar consultoria',
     mensagem:
       'Olá! Vim pelo site da KG Cruz Assessoria Contábil e gostaria de uma *consultoria tributária*.\n\nPara agilizar, já deixo algumas informações:\n• Meu nome:\n• Empresa e atividade:\n• Regime tributário atual:\n• O que gostaria de melhorar (pagar menos imposto, organizar a empresa etc.):\n\nAguardo o retorno. Obrigado(a)!',
-    cartao: { titulo: 'Consultoria', subtitulo: 'tributária', foto: 'consultoria-graficos.jpg', cor: '#d4af37' },
+    cartao: { titulo: 'Consultoria', subtitulo: 'tributária', foto: 'consultoria-reuniao.jpg', cor: '#d4af37' },
   },
 ];
